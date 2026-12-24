@@ -403,3 +403,81 @@
   .parallax { transform: none; }
   .magnetic { transform: none; }
 }
+
+
+
+
+
+
+/* Paragraph */
+#developer-record .section-intro{
+	transform: translatex(-837px) translatey(0px);
+	margin-right: 0px;
+	width: 748px;
+}
+
+/* Paragraph */
+#portfolio .section-intro{
+	transform: translatex(-848px) translatey(0px);
+	margin-right: 0px;
+	width: 808px;
+}
+
+/* Image */
+#slot-reviews-aarohi #slot-reviews-aarohi-image{
+	transform: translatex(-41px) translatey(0px);
+	margin-right: 0px;
+}
+
+/* Block Quote */
+figcaption .quote blockquote{
+	padding-bottom: 2px;
+	transform: translatex(-953px) translatey(-22px);
+	display: none;
+}
+
+/* Paragraph */
+#customer-note .section-intro{
+	transform: translatex(-848px) translatey(0px);
+	margin-right: 0px;
+	width: 724px;
+}
+
+/* Bold */
+.stat strong{
+	left: 48px;
+	position: relative;
+}
+
+/* Text */
+.stat span{
+	bottom: -6px;
+	position: relative;
+	left: 52px;
+}
+
+/* Paragraph */
+#evidence-map .section-intro{
+	transform: translatex(-848px) translatey(7px);
+	width: 847px;
+}
+
+/* Paragraph */
+#project-lens .section-intro{
+	transform: translatex(-848px) translatey(0px);
+	margin-right: 0px;
+	padding-right: 0px;
+	width: 777px;
+}
+
+/* Paragraph */
+#review-checklist .section-intro{
+	transform: translatex(-848px) translatey(0px);
+	width: 684px;
+}
+
+/* Marquee */
+#main .marquee{
+	display: none;
+}
+
